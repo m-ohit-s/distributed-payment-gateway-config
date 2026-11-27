@@ -1,0 +1,8 @@
+server.port: 9040
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/vault-db
+    
+vault:
+  master-key: ncK966DeyR0/DKrtRqlvtD8lSVtGw/4SGbHJuKCK0Cs=

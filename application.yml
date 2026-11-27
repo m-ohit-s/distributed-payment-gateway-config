@@ -63,9 +63,4 @@ app:
     use-case:
      api-key:
        requests-per-min: 10
-
-  webhook:
-    delivery:
-      redis-key: "webhook-retry"
-      poll-batch-size: 100
       
