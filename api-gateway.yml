@@ -6,6 +6,7 @@ app:
     public-routes:
       - "/v1/auth/**"
       - "/webhook/**"
+      - "/actuator/**"
     jwt-routes:
       - "/v1/merchants/**"
       - "/v1/admin/**"
