@@ -2,7 +2,7 @@ server.port: 9030
 
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/payment-db
+    url: jdbc:postgresql://localhost:5433/payment-db
 
   cloud:
     openfeign:
