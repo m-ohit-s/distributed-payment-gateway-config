@@ -45,3 +45,6 @@ spring:
               uri: lb://operation-service
               predicates:
                 - Path=/webhooks/**
+
+jwt:
+  secret-key: dont-use-in-prod-skfjksdfjsldfjaslkdfjaslkdfjadslkfasdklfjadslkfjdnvvknfsvnsadlkfkawojfeapwjf
