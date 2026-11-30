@@ -24,40 +24,40 @@ spring:
       key-serializer: org.apache.kafka.common.serialization.StringSerializer
       value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
     consumer:
-      group_id: payment-gateway-microservice
+      group-id: payment-gateway-microservice
       auto-offset-reset: earliest
       key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
       value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
       properties:
         spring.json.trusted.packages: "com.myspace.payment_gateway.*"
 
-  eureka:
-    client:
-      serviceUrl:
-        defaultZone: http://localhost:8761/eureka
-    instance:
-      prefer-ip-address: true
-      hostname: localhost
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka
+  instance:
+    prefer-ip-address: true
+    hostname: localhost
 
-  management:
-    endpoints:
-      web:
-        exposure:
-          include: health,info,prometheus
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  tracing:
+    sampling:
+      probability: 1.0
+  zipkin:
     tracing:
-      sampling:
-        probability: 1.0
-    zipkin:
-      tracing:
-        endpoint: http://localhost:9411/api/v2/spans
-    metrics:
-      tags:
-        application: ${spring.application.name}
-          
-  logging:
-    level:
-      org.apache.kafka.clients: WARN
-      org.apache.kafka.common: WARN
+      endpoint: http://localhost:9411/api/v2/spans
+  metrics:
+    tags:
+      application: ${spring.application.name}
+
+logging:
+  level:
+    org.apache.kafka.clients: WARN
+    org.apache.kafka.common: WARN
 
 app:
   kafka:
@@ -66,10 +66,8 @@ app:
       order: order.events
       refund: refund.events
       settlement: settlement.events
-
   rate-limit:
     method: bucket-lua
     use-case:
-     api-key:
-       requests-per-min: 10
-      
+      api-key:
+        requests-per-min: 10
