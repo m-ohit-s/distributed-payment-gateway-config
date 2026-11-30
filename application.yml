@@ -39,7 +39,7 @@ spring:
       prefer-ip-address: true
       hostname: localhost
 
-  managements:
+  management:
     endpoints:
       web:
         exposure:
