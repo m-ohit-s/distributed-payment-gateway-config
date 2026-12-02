@@ -37,6 +37,14 @@ resilience4j:
         max-attempts: 2
         wait-duration: 500ms
 
+settlement:
+  simulator:
+    poll-interval-ms: 5000
+    chaos-mode: NORMAL
+    min-delay-seconds: 2
+    max-delay-seconds: 6
+    success-rate: 90
+
 app:
   webhook:
     delivery:
