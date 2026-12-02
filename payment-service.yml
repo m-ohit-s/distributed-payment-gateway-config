@@ -55,3 +55,15 @@ payment:
         min-delay-seconds: 4
         max-delay-seconds: 10
         success-rate: 80
+
+---
+
+spring:
+  config:
+    activate:
+      on-profile: k8s
+  
+  datasource:
+    url: jdbc:postgresql://postgres.razorpay-core.svc.cluster.local:5432/payment-db
+    username: postgres
+    password: ${PAYMENT_DB_PASSWORD}
