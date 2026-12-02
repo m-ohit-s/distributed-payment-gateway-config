@@ -20,6 +20,8 @@ spring:
       port: 6379
   kafka:
     bootstrap-servers: localhost:29092
+    listener:
+      ack-mode: manual
     producer:
       acks: all
       key-serializer: org.apache.kafka.common.serialization.StringSerializer
