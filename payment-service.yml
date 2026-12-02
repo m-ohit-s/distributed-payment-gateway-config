@@ -37,3 +37,21 @@ resilience4j:
       vault-service:
         max-attempts: 2
         wait-duration: 500ms
+
+payment:
+  simulator:
+    poll-interval-ms: 5000
+    chaos-mode: SUCCESS
+    method:
+      CARD:
+        min-delay-seconds: 2
+        max-delay-seconds: 6
+        success-rate: 100
+      UPI:
+        min-delay-seconds: 1
+        max-delay-seconds: 3
+        success-rate: 95
+      NET_BANKING:
+        min-delay-seconds: 4
+        max-delay-seconds: 10
+        success-rate: 80
