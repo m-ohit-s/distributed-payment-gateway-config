@@ -24,7 +24,7 @@ spring:
   
   datasource:
     url: jdbc:postgresql://postgres.razorpay-core.svc.cluster.local:5432/vault-db
-    username: postgres
+    username: vault
     password: ${VAULT_DB_PASSWORD}
 
 vault:

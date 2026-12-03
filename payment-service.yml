@@ -65,5 +65,5 @@ spring:
   
   datasource:
     url: jdbc:postgresql://postgres.razorpay-core.svc.cluster.local:5432/payment-db
-    username: postgres
+    username: payment
     password: ${PAYMENT_DB_PASSWORD}

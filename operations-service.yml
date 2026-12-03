@@ -60,6 +60,6 @@ spring:
   
   datasource:
     url: jdbc:postgresql://postgres.razorpay-core.svc.cluster.local:5432/operations-db
-    username: postgres
+    username: operations_user
     password: ${OPERATIONS_DB_PASSWORD}
 
