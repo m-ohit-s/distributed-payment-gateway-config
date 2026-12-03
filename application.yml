@@ -104,11 +104,15 @@ spring:
     redis: 
       host: redis.razorpay-core.svc.cluster.local
       port: 6379
-    kafka:
-      bootstrap-servers: kafka.razorpay-core.svc.cluster.local:29092
-    cloud:
-      discovery: 
-        enabled: false
+  kafka:
+    bootstrap-servers: kafka.razorpay-core.svc.cluster.local:29092
+  cloud:
+    discovery: 
+      enabled: false
+  task:
+    scheduling:
+      pool:
+        size: 4
 
 eureka:
   client:
